@@ -122,6 +122,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "Echo",
+        "description": "ECHO — red echo capsule face, dot digits\nOriginal — Heartbeat, Xiaomi Smart Band 10 face\nRed capsules nest outward ring after ring, the color getting deeper toward the edge; right in the middle is a row of white dot digits. On screen-on, a wave slowly pushes outward from the inside and only stops at the outermost ring. A remake of CMF Echo, with the original circle stretched into a tall capsule.\nSupports Xiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "エコー Echo",
+        "description": "ECHO — 赤いエコーのカプセル文字盤、ドット数字\nオリジナル — 心拍、Xiaomi Smart Band 10 文字盤\n赤いカプセルが一重また一重と外側へ重なり、縁に近いほど色が深くなります。真ん中には白い丸ドットの数字が一列に並んでいます。画面点灯時には、波がひとつ内側からゆっくりと外へ押し出され、一番外側の輪まで届いてようやく止まります。CMF Echo のリメイクで、元の円形を縦長のカプセルに引き伸ばしました。\nXiaomi Smart Band 9 / 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6 に対応\n更新：REDMI Watch 6 版を追加しました\nAstroBox の仕様上、ライブフォトをアップロードできません。画面点灯時と AOD のアニメーションや、詳しい使い方の説明は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
